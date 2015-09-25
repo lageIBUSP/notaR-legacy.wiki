@@ -9,16 +9,16 @@ O notaR é um sistema para correção automática de exercícios em linguagem R,
 
 ## Páginas de ajuda
 ### Para alunos:
-* Submetendo respostas
+* [[Submetendo respostas]]
 
 ### Para professores:
-* Cadastro de exercícios.
-* Gerenciando turmas, alunos e prazos.
+* [[Cadastro]] de exercícios.
+* [[Gerenciando turmas]], alunos e prazos.
 
 ### Para administradores:
 * [Baixe] (https://github.com/lageIBUSP/notaR/releases) a última versão do código.
-* Instalação do notaR para um curso novo.
-* Documentação técnica do notaR.
+* [[Instalação do notaR]] para um curso novo.
+* [[Documentação técnica]] do notaR.
 
 ### Lista de tarefas
 * Veja a [lista de tarefas] (https://github.com/lageIBUSP/notaR/issues)
