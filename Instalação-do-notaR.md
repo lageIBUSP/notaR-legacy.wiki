@@ -6,10 +6,10 @@ A versão atual do código foi testada usando
   * Debian 6.0.8 (Squeeze)
   * Apache 2.2.16
   * PHP 5.3.3-7
-  * MySQL 5.1.72
-  * R 2.11.1
-  * Rserve 0.6-8
-  * RMySQL 0.9-3
+  * MySQL 5.1.73
+  * R 3.2.2
+  * Rserve 1.7.3
+  * RMySQL 0.10.6
 
 Outras versões desses programas e bibliotecas podem apresentar problemas inesperados. Entre em contato caso você encontre um bug.
 
