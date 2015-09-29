@@ -39,3 +39,25 @@ E utiliza recursos de:
 ### Desenvolvimento
 
 O notaR é um projeto em desenvolvimento, e precisamos de voluntários. Se você gostaria de contribuir, entre em contato através de nossa página no [Github] (https://github.com/lageIBUSP/notaR).
+
+### Equipe
+
+**Conceito original:** André Chalom, Paulo Inácio Prado & Alexandre Adalardo
+
+**Projeto e implementação:** André Chalom
+
+**Colaboradores:**
+* Danilo Pereira Mori
+* Débora Brandt
+* Diogo Melo
+* Fernando Rossine
+* Gustavo Burin Ferreira
+* Hamanda Cavalheri
+* Juliana Vendrami
+* Mali Salles
+* Marcelo Awade
+* Marília Gaiarsa
+* Melina de Souza Leite
+* Paula Lemos da Costa
+* Sara Mortara
+* Tauana Junqueira da Cunha
