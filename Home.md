@@ -47,7 +47,8 @@ O notaR é um projeto em desenvolvimento, e precisamos de voluntários. Se você
 **Projeto e implementação:** André Chalom
 
 **Colaboradores:**
-* Danilo Pereira Mori
+* Alberto Vicentini
+* Danilo Muniz
 * Débora Brandt
 * Diogo Melo
 * Fernando Rossine
