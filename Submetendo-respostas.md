@@ -24,4 +24,4 @@ Se o notaR retornar uma mensagem de erro, preste atenção nas seguintes coisas:
   * Tente executar seu script no R. Talvez exista algum erro de digitação.
   * Se o exercício pede para você ler algum arquivo, tome cuidado de salvar os arquivos de dados exatamente com o nome que aparece no enunciado dos exercícios. Preste atenção nas maiúsculas e minúsculas, e não use diretórios: ''read.csv("C:/Users/esaligna.CSV")'' vai dar errado, enquanto ''read.csv("esaligna.csv")'' vai dar certo.
   * Verifique se o seu script está fazendo referência a algum objeto que foi criado na sessão. Para isso, você pode abrir novamente o R e executar *apenas* o script que você está entregando.
-  * No momento, o notaR não permite a execução de gráficos. Remova comandos que abrem dispositivos gráficos (como *plot* ou *hist*) do seu código antes de enviar.
+  * O notaR não se dá perfeitamente bem com gráficos. Na maior parte das vezes, os gráficos gerados são apenas ignorados, mas se você encontrar um problema na execução de um script, tente remover comandos que abrem dispositivos gráficos (como *plot* ou *hist*) do seu código antes de enviar.
