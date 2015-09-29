@@ -43,7 +43,7 @@ Por efeitos didáticos, às vezes é interessante impedir que os alunos utilizem
 
 O notaR cria um diretório temporário para cada exercício corrigido, contendo todos os arquivos que forem gerados pelo aluno. Desta forma, os testes podem testar se um certo arquivo foi gerado corretamente.
 
-Nesse diretório também devem estar os arquivos que serão utilizados pelo script dos alunos. Durante as pré-condições, copie os arquivos necessários para o diretório temporário utilizando o comando **file.copy('/path/to/file', '.')**.
+Nesse diretório também estão os arquivos que serão utilizados pelo script dos alunos. O notaR copia automaticamente todos os arquivos de dados disponíveis para essa área de trabalho antes da execução dos exercícios.
 
 ### Dicas para construção dos testes
 
