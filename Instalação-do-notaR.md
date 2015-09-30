@@ -23,7 +23,7 @@ Em sistemas Debian-based, a instalação de todos os programas de suporte pode s
 
 Palavras entre {chaves} devem ser substituídas de acordo com as suas preferências.
 
-  * MySQL: (as bibliotecas libdbd-mysql e libmysqlclient-dev são necessárias para o pacote RMySQL)
+  * MySQL e bibliotecas relacionadas
 
 ```
   sudo apt-get install mysql-server libdbd-mysql libmysqlclient-dev
@@ -83,19 +83,7 @@ Palavras entre {chaves} devem ser substituídas de acordo com as suas preferênc
   chown -R www-data:www-data /var/www/{notaR}
 ```
 
-* Edite as informações de segurança e configuração nos arquivos config.php; corretor.R e graficos.R (TODO: [centralizar senha] (https://github.com/lageIBUSP/notaR/issues/3)).
-
-* A geração de gráficos e a limpeza da área temporária de uploads, no momento, estão sendo feitas a partir de um job de [cron] (http://en.wikipedia.org/wiki/Cron). Edite a crontab com o comando
-
-```
-  crontab -e
-```  
-E inclua a linhas
-
-```
-  0  3  *   *   *     rm -f /var/www/{notaR}/tmp/* &> /dev/null
-  30 *  *   *   *     /var/www/{notaR}/grafico.R &> /dev/null
-```
+* Edite as informações de segurança e configuração no arquivo config.php.
 
 ## Cadastrando os exercícios no notaR 
 
