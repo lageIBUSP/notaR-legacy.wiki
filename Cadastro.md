@@ -27,7 +27,7 @@ Cada teste deve ser cadastrado com os seguintes campos:
   - **Condição:** comando R que será avaliado. Veja alguns nas dicas, abaixo.
   - **Dica:** qual será a mensagem retornada para o aluno caso esse teste avalie para FALSE. Deve ser clara e indicativa do que aluno deve fazer para corrigir o problema.
 
-Não se preocupe se algum teste ficar em branco nessa página. Apenas os testes com condições preenchidas serão usados para computar a nota.
+Você pode usar os botões em forma de seta ao lado do número de cada teste para reordena-los. Não se preocupe se algum teste ficar em branco nessa página. Apenas os testes com condições preenchidas serão usados para computar a nota.
 
 ### Equações 
 
