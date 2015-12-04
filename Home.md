@@ -35,7 +35,9 @@ O código do notaR é baseado nos projetos:
 
 E utiliza recursos de:
   * [jQuery] (http://code.jquery.com/)
+  * [Bootstrap] (http://getbootstrap.com/)
   * [jQuery timepicker] (http://trentrichardson.com)
+  * [jQuery latex] (http://blog.dreasgrech.com/2009/12/jslatex-jquery-plugin-to-directly-embed.html)
 
 ### Desenvolvimento
 
