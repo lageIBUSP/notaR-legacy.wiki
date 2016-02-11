@@ -8,8 +8,12 @@ Há dois motivos para impedir que os alunos usem certas funções nos seus scrip
 
 ## Impedimentos globais
 
-Um impedimento global é um impedimento que não está associado a um único exercício. Ou seja, será impossível para qualquer aluno executar uma resposta a qualquer exercício contendo esse impedimento. É possível gerenciar impedimentos globais à partir do link "Impedimentos" no menu lateral. Tome cuidado de nunca cadastrar um impedimento que seja parte de outra função importante; por exemplo, cadastrar "plot" como impedimento faz com que seja impossível usar "plot.new".
+Um impedimento global é um impedimento que não está associado a um único exercício. Ou seja, será impossível para qualquer aluno executar uma resposta a qualquer exercício contendo esse impedimento. É possível gerenciar impedimentos globais à partir do link "Impedimentos" no menu lateral. É possível cadastrar novos impedimentos globais, e remover alguns impedimentos. Alguns impedimentos são internamente classificados como "essenciais", e portanto é impossível removê-los.
+
+**Tome cuidado** de nunca cadastrar um impedimento que seja parte de outra função importante; por exemplo, cadastrar "plot" como impedimento faz com que seja impossível usar "plot.new".
 
 ## Impedimentos locais
 
 É possível cadastrar alguns impedimentos específicos de um exercício. O link "Impedimentos" no menu lateral traz uma lista de todos os exercícios com impedimentos locais cadastrados. Clique no ícone ao lado de cada impedimento para ser direcionado à página de edição daquele exercício.
+
+Nenhum impedimento local é considerado "essencial", então todo impedimento local pode ser editado ou removido.
