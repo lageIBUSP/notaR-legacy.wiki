@@ -3,6 +3,8 @@
 ## Um sistema para notas automatizadas em cursos que utilizam a linguagem R
 _Andre Chalom 2012/08/30 11:13_
 
+**Esta é a página de ajuda do notaR. Para usar o sistema, vá para http://www.lage.ib.usp.br/rserve**
+
 ## Resumo
 
 O notaR é um sistema para correção automática de exercícios em linguagem R, armazenamento e visualização das notas resultantes. Ele é um software colaborativo, desenvolvido em linguagens de código aberto.
