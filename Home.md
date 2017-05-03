@@ -19,31 +19,31 @@ O notaR é um sistema para correção automática de exercícios em linguagem R,
 * [[Gerenciando arquivos e proibições]].
 
 ### Para administradores:
-* [Baixe] (https://github.com/lageIBUSP/notaR/releases) a última versão do código.
+* [Baixe](https://github.com/lageIBUSP/notaR/releases) a última versão do código.
 * [[Instalação do notaR]] para um curso novo.
 * [[Documentação técnica]] do notaR.
 
 ### Lista de tarefas
-* Veja a [lista de tarefas] (https://github.com/lageIBUSP/notaR/issues)
+* Veja a [lista de tarefas](https://github.com/lageIBUSP/notaR/issues)
 
 ### Licença
 
-O código fonte do notaR está disponível sob a licença [CC3-Attr-Brazil] (http://creativecommons.org/licenses/by/3.0/br/deed.en_US). Isso quer dizer que você pode usar o notaR, alterar seu código e redistribui-lo, desde que você mantenha a licença e indique o autor original do trabalho.
+O código fonte do notaR está disponível sob a licença [CC3-Attr-Brazil](http://creativecommons.org/licenses/by/3.0/br/deed.en_US). Isso quer dizer que você pode usar o notaR, alterar seu código e redistribui-lo, desde que você mantenha a licença e indique o autor original do trabalho.
 
 O código do notaR é baseado nos projetos:
 
-  * [Rserve] (http://www.rforge.net/Rserve)
-  * [Rserve-php] (http://code.google.com/p/rserve-php)
+  * [Rserve](http://www.rforge.net/Rserve)
+  * [Rserve-php](http://code.google.com/p/rserve-php)
 
 E utiliza recursos de:
-  * [jQuery] (http://code.jquery.com/)
-  * [Bootstrap] (http://getbootstrap.com/)
-  * [jQuery timepicker] (http://trentrichardson.com)
-  * [jQuery latex] (http://blog.dreasgrech.com/2009/12/jslatex-jquery-plugin-to-directly-embed.html)
+  * [jQuery](http://code.jquery.com/)
+  * [Bootstrap](http://getbootstrap.com/)
+  * [jQuery timepicker](http://trentrichardson.com)
+  * [jQuery latex](http://blog.dreasgrech.com/2009/12/jslatex-jquery-plugin-to-directly-embed.html)
 
 ### Desenvolvimento
 
-O notaR é um projeto em desenvolvimento, e precisamos de voluntários. Se você gostaria de contribuir, entre em contato através de nossa página no [Github] (https://github.com/lageIBUSP/notaR).
+O notaR é um projeto em desenvolvimento, e precisamos de voluntários. Se você gostaria de contribuir, entre em contato através de nossa página no [Github](https://github.com/lageIBUSP/notaR).
 
 ### Equipe
 
