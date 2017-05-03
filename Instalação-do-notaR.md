@@ -13,7 +13,7 @@ A versão atual do código foi testada usando
 
 Outras versões desses programas e bibliotecas podem apresentar problemas inesperados. Entre em contato caso você encontre um bug.
 
-É altamente recomendável rodar o notaR em um servidor que use [NTP] (http://www.ntp.org/|NTP), para evitar problemas com horário limite de submissão de arquivos.
+É altamente recomendável rodar o notaR em um servidor que use [NTP](http://www.ntp.org/|NTP), para evitar problemas com horário limite de submissão de arquivos.
 
 ## Instalação do software de suporte
 
@@ -49,7 +49,7 @@ Palavras entre {chaves} devem ser substituídas de acordo com as suas preferênc
 
 **Importante**: O notaR exige que códigos em R sejam executados pelo servidor, o que pode levar a vulnerabilidades de segurança. Não utilize o sistema se você não compreender perfeitamente os riscos envolvidos!
 
-  * [Baixe] (https://github.com/lageIBUSP/notaR/releases) o pacote mais recente com os arquivos do notaR e descompacte os arquivos com
+  * [Baixe](https://github.com/lageIBUSP/notaR/releases) o pacote mais recente com os arquivos do notaR e descompacte os arquivos com
 ```
   tar xvf notaR-{versão}.tar.gz
   cd notaR-{versão}
@@ -66,7 +66,7 @@ Palavras entre {chaves} devem ser substituídas de acordo com as suas preferênc
   useradd -M -g rserve rserve
 ```
 
-* Crie uma jail de [chroot] (http://en.wikipedia.org/wiki/Chroot) exclusiva para a a execução do Rserve.
+* Crie uma jail de [chroot](http://en.wikipedia.org/wiki/Chroot) exclusiva para a a execução do Rserve.
 
 * O servidor do Rserve deve ser iniciado toda vez que a máquina for reiniciada. Para facilitar isso, um script de **exemplo** de inicialização é fornecido. Você **deve** adaptar esse script para as configurações de segurança do seu sistema. Você pode instalar o script com:
 
