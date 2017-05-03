@@ -50,7 +50,7 @@ Veja mais detalhes sobre arquivos e proibições na página [[Gerenciando arquiv
 ### Dicas para construção dos testes
 
 * Comece testando se os objetos existem com exists(). Depois, teste propriedades dele (length, class).
-````R
+```R
   > a <- 1;
   > exists("a");
   [1] TRUE
